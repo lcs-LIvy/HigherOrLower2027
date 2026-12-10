@@ -16,9 +16,9 @@ struct CardFaceView: View {
 
             Text("7")
                 .font(.system(size: 80))
-                .foregroundStyle(Color.white)
+                .foregroundStyle(Color.black)
                 .frame(width: 120, height: 180)
-                .background(Color.black)
+                .background(Color.white)
                 .clipShape(RoundedRectangle(cornerRadius: 16))
 
             Text("The card showing now")
